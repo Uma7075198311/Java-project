@@ -1,0 +1,4 @@
+1,uma,9876543210,delux,booked
+1,mahi,9876543210,booked,booked
+2,nani,987698765,delux,not
+3,varalakshmi,789654321,ac,booked
